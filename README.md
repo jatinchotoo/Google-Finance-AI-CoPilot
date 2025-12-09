@@ -12,3 +12,5 @@ This project changes that — it reads your financial data, generates insights, 
 - Demo notebooks  
 - Setup instructions  
 - Real-world finance use cases  
+
+![Workflow](images/google-finance-copilot.png)
